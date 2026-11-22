@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "Nexadrop Driver",
+    "slug": "flash-driver",
+    "scheme": "nexadrop-driver",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "com.stryxis.flash.driver",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.stryxis.flash.driver",
+      "adaptiveIcon": {
+        "foregroundImage": "./vendor/mobile/assets/nexadrop-icon.png",
+        "backgroundColor": "#F5F6F7"
+      }
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Nexadrop uses your location for pickup and active trips.",
+          "isIosBackgroundLocationEnabled": true,
+          "isAndroidBackgroundLocationEnabled": true,
+          "isAndroidForegroundServiceEnabled": true,
+          "locationAlwaysAndWhenInUsePermission": "Nexadrop Driver tracks your location while online and during active trips."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Select driver verification photographs.",
+          "microphonePermission": "Nexadrop uses the microphone for calls between passengers and drivers."
+        }
+      ],
+      "expo-notifications",
+      "expo-system-ui"
+    ],
+    "owner": "joleen",
+    "extra": {
+      "eas": {
+        "projectId": "62e84736-1e8f-4e76-97c1-038c02573d3d"
+      }
+    },
+    "icon": "./vendor/mobile/assets/nexadrop-icon.png",
+    "splash": {
+      "image": "./vendor/mobile/assets/nexadrop-splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F5F6F7"
+    },
+    "platforms": [
+      "ios",
+      "android"
+    ]
+  }
+}
